@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PyCourse ورود به حساب کاربری - پلتفرم آموزشی</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/login.css">
+</head>
+<body>
+    <div class="container">
+        <div class="form-container">
+            <div class="welcome-section">
+                <div class="logo">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>آکادمی PyCourse</span>
+                </div>
+                <h1 class="welcome-title">خوش آمدید بازگشت!</h1>
+                <p class="welcome-text">لطفاً برای ادامه به حساب کاربری خود وارد شوید و از امکانات پلتفرم آموزشی ما بهره‌مند شوید.</p>
+                
+                <div class="features">
+                    <div class="feature">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                        <div>
+                            <h4>دسترسی به دوره‌ها</h4>
+                            <p>به صدها ساعت محتوای آموزشی دسترسی پیدا کنید</p>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-chart-line"></i>
+                        <div>
+                            <h4>پیگیری پیشرفت</h4>
+                            <p>پیشرفت تحصیلی خود را به صورت نموداری مشاهده کنید</p>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-certificate"></i>
+                        <div>
+                            <h4>گواهینامه‌ها</h4>
+                            <p>پس از اتمام دوره‌ها گواهینامه معتبر دریافت کنید</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="stats">
+                    <div class="stat-item">
+                        <span class="stat-number">۵,۰۰۰+</span>
+                        <span class="stat-label">دانشجو</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">۲۰۰+</span>
+                        <span class="stat-label">دوره آموزشی</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">۹۸%</span>
+                        <span class="stat-label">رضایت‌مندی</span>
+                    </div>
+                </div>
+                
+                <div class="illustration">
+                    <i class="fas fa-sign-in-alt"></i>
+                </div>
+            </div>
+            
+            <div class="form-section">
+                <div class="form-header">
+                    <h2>ورود به حساب کاربری</h2>
+                    <p>لطفاً اطلاعات حساب خود را وارد کنید</p>
+                </div>
+                
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label for="username">
+                            <i class="fas fa-user"></i>
+                            نام کاربری یا ایمیل
+                        </label>
+                        <input type="text" id="username" name="username" placeholder="نام کاربری یا آدرس ایمیل خود را وارد کنید" required>
+                        <div class="error-message" id="username-error"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="password">
+                            <i class="fas fa-lock"></i>
+                            رمز عبور
+                        </label>
+                        <div class="password-container">
+                            <input type="password" id="password" name="password" placeholder="رمز عبور خود را وارد کنید" required>
+                            <button type="button" class="toggle-password" id="togglePassword">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                        <div class="error-message" id="password-error"></div>
+                    </div>
+                    
+                    <div class="form-options">
+                        <div class="checkbox-group remember-me">
+                            <input type="checkbox" id="remember" name="remember">
+                            <label for="remember">مرا به خاطر بسپار</label>
+                        </div>
+                        <a href="#" class="forgot-password">رمز عبور را فراموش کرده‌ام</a>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn" id="submitBtn">
+                        <span class="btn-text">ورود به حساب</span>
+                        <i class="fas fa-sign-in-alt"></i>
+                    </button>
+                    
+                    <div class="divider">
+                        <span>یا</span>
+                    </div>
+                    
+                    <div class="social-login">
+                        <p>ورود با حساب‌های دیگر</p>
+                        <div class="social-icons">
+                            <button type="button" class="social-btn google-btn">
+                                <i class="fab fa-google"></i>
+                                <span>گوگل</span>
+                            </button>
+                            <button type="button" class="social-btn github-btn">
+                                <i class="fab fa-github"></i>
+                                <span>گیت‌هاب</span>
+                            </button>
+                            <button type="button" class="social-btn microsoft-btn">
+                                <i class="fab fa-microsoft"></i>
+                                <span>مایکروسافت</span>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="register-link">
+                        <p>حساب کاربری ندارید؟ <a href="#">ثبت‌نام کنید</a></p>
+                    </div>
+                </form>
+                
+                <div class="security-notice">
+                    <i class="fas fa-shield-alt"></i>
+                    <p>اطلاعات شما با استفاده از پروتکل SSL رمزنگاری شده و در امان است.</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Modal برای نمایش موفقیت‌آمیز بودن ورود -->
+        <div class="modal" id="successModal">
+            <div class="modal-content">
+                <div class="modal-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h3>ورود موفقیت‌آمیز بود!</h3>
+                <p>در حال انتقال به داشبورد کاربری...</p>
+                <div class="loading-bar">
+                    <div class="loading-progress"></div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Modal بازیابی رمز عبور -->
+        <div class="modal" id="forgotPasswordModal">
+            <div class="modal-content">
+                <div class="modal-icon">
+                    <i class="fas fa-key"></i>
+                </div>
+                <h3>بازیابی رمز عبور</h3>
+                <p>لطفاً ایمیل خود را وارد کنید تا لینک بازیابی رمز عبور برای شما ارسال شود.</p>
+                
+                <form id="forgotPasswordForm">
+                    <div class="form-group">
+                        <label for="recovery-email">آدرس ایمیل</label>
+                        <input type="email" id="recovery-email" placeholder="example@domain.com" required>
+                        <div class="error-message" id="recovery-email-error"></div>
+                    </div>
+                    
+                    <div class="modal-buttons">
+                        <button type="button" class="modal-btn secondary-btn" id="cancelRecovery">انصراف</button>
+                        <button type="submit" class="modal-btn" id="sendRecoveryLink">ارسال لینک بازیابی</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+        
+        <!-- Modal تایید ارسال لینک بازیابی -->
+        <div class="modal" id="recoverySentModal">
+            <div class="modal-content">
+                <div class="modal-icon">
+                    <i class="fas fa-paper-plane"></i>
+                </div>
+                <h3>لینک بازیابی ارسال شد</h3>
+                <p>لینک بازیابی رمز عبور به ایمیل شما ارسال شد. لطفاً صندوق ایمیل خود را بررسی کنید.</p>
+                <button class="modal-btn" id="closeRecoveryModal">تأیید</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/login.js"></script>
+</body>
+</html>

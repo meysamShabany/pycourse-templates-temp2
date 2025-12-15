@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PyCourse ثبت نام - پلتفرم آموزشی</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/register.css">
+</head>
+<body>
+    <div class="container">
+        <div class="form-container">
+            <div class="welcome-section">
+                <div class="logo">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>آکادمی PyCourse</span>
+                </div>
+                <h1 class="welcome-title">به جامعه ما بپیوندید</h1>
+                <p class="welcome-text">با ثبت نام در پلتفرم آموزشی ما، به منابع آموزشی بی‌نظیری دسترسی پیدا خواهید کرد.</p>
+                
+                <div class="features">
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>دوره‌های آموزشی متنوع</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>مدرسین با تجربه</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>پشتیبانی ۲۴ ساعته</span>
+                    </div>
+                </div>
+                
+                <div class="illustration">
+                    <i class="fas fa-user-plus"></i>
+                </div>
+            </div>
+            
+
+            <div class="form-section">
+                <div class="form-header">
+                    <h2>ایجاد حساب کاربری</h2>
+                    <p>لطفا اطلاعات خود را وارد کنید</p>
+                </div>
+                
+                <form id="registrationForm">
+                    <div class="form-group">
+                        <label for="fullname">
+                            <i class="fas fa-user"></i>
+                            نام کامل
+                        </label>
+                        <input type="text" id="fullname" name="fullname" placeholder="نام و نام خانوادگی خود را وارد کنید" required>
+                        <div class="error-message" id="fullname-error"></div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">
+                                <i class="fas fa-envelope"></i>
+                                آدرس ایمیل
+                            </label>
+                            <input type="email" id="email" name="email" placeholder="example@domain.com" required>
+                            <div class="error-message" id="email-error"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">
+                                <i class="fas fa-phone"></i>
+                                شماره تماس
+                            </label>
+                            <input type="tel" id="phone" name="phone" placeholder="09xxxxxxxxx" required>
+                            <div class="error-message" id="phone-error"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="password">
+                                <i class="fas fa-lock"></i>
+                                رمز عبور
+                            </label>
+                            <input type="password" id="password" name="password" placeholder="رمز عبور قوی انتخاب کنید" required>
+                            <div class="error-message" id="password-error"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="confirm-password">
+                                <i class="fas fa-lock"></i>
+                                تأیید رمز عبور
+                            </label>
+                            <input type="password" id="confirm-password" name="confirm-password" placeholder="رمز عبور را مجدداً وارد کنید" required>
+                            <div class="error-message" id="confirm-password-error"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="birthdate">
+                            <i class="fas fa-calendar-alt"></i>
+                            تاریخ تولد
+                        </label>
+                        <input type="date" id="birthdate" name="birthdate" required>
+                        <div class="error-message" id="birthdate-error"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="education">
+                            <i class="fas fa-graduation-cap"></i>
+                            سطح تحصیلات
+                        </label>
+                        <select id="education" name="education" required>
+                            <option value="" selected disabled>سطح تحصیلات خود را انتخاب کنید</option>
+                            <option value="diploma">دیپلم</option>
+                            <option value="associate">کاردانی</option>
+                            <option value="bachelor">کارشناسی</option>
+                            <option value="master">کارشناسی ارشد</option>
+                            <option value="phd">دکترا</option>
+                            <option value="other">سایر</option>
+                        </select>
+                        <div class="error-message" id="education-error"></div>
+                    </div>
+                    
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="terms" name="terms" required>
+                        <label for="terms">
+                            <a href="#" class="terms-link">قوانین و شرایط</a> استفاده از سرویس را خوانده و می‌پذیرم.
+                        </label>
+                        <div class="error-message" id="terms-error"></div>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn" id="submitBtn">
+                        <span class="btn-text">ثبت نام</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                    
+                    <div class="login-link">
+                        <p>قبلاً حساب کاربری دارید؟ <a href="#">وارد شوید</a></p>
+                    </div>
+                </form>
+                
+                <div class="social-login">
+                    <p>یا با استفاده از</p>
+                    <div class="social-icons">
+                        <button class="social-btn google-btn">
+                            <i class="fab fa-google"></i>
+                            <span>گوگل</span>
+                        </button>
+                        <button class="social-btn github-btn">
+                            <i class="fab fa-github"></i>
+                            <span>گیت‌هاب</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="modal" id="successModal">
+            <div class="modal-content">
+                <div class="modal-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h3>ثبت نام موفقیت‌آمیز بود!</h3>
+                <p>حساب کاربری شما با موفقیت ایجاد شد. لطفاً ایمیل خود را برای تأیید بررسی کنید.</p>
+                <button class="modal-btn" id="closeModal">تأیید</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/register.js"></script>
+</body>
+</html>

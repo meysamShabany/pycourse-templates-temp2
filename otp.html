@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> PyCourse تأیید کد امنیتی - پلتفرم آموزشی</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/otp.css">
+</head>
+<body>
+    <div class="container">
+        <div class="form-container">
+
+            <div class="welcome-section">
+                <div class="logo">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>آکادمی PyCourse</span>
+                </div>
+                <h1 class="welcome-title">کد تأیید ارسال شد</h1>
+                <p class="welcome-text">کد تأیید ۶ رقمی به شماره موبایل و ایمیل شما ارسال شده است. لطفاً آن را در کادرهای زیر وارد کنید.</p>
+                
+                <div class="otp-info">
+                    <div class="info-item">
+                        <i class="fas fa-mobile-alt"></i>
+                        <div>
+                            <p class="info-label">شماره موبایل</p>
+                            <p class="info-value">۰۹۱۲••••۸۹۷</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <p class="info-label">ایمیل</p>
+                            <p class="info-value">ali••••@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="security-tips">
+                    <h3><i class="fas fa-shield-alt"></i> نکات امنیتی</h3>
+                    <ul>
+                        <li>کد تأیید را در اختیار دیگران قرار ندهید</li>
+                        <li>کد تأیید فقط ۵ دقیقه اعتبار دارد</li>
+                        <li>در صورت دریافت نکردن کد، گزینه ارسال مجدد را بزنید</li>
+                    </ul>
+                </div>
+                
+                <div class="illustration">
+                    <i class="fas fa-key"></i>
+                </div>
+            </div>
+            
+
+            <div class="form-section">
+                <div class="form-header">
+                    <h2>تأیید هویت دو مرحله‌ای</h2>
+                    <p>لطفاً کد ۶ رقمی را وارد کنید</p>
+                </div>
+                
+                <div class="otp-instructions">
+                    <div class="instruction-icon">
+                        <i class="fas fa-info-circle"></i>
+                    </div>
+                    <p>کد تأیید ۶ رقمی برای تکمیل ثبت‌نام لازم است. لطفاً هر رقم را در خانه مربوطه وارد کنید.</p>
+                </div>
+                
+                <form id="otpForm">
+                    <div class="otp-container">
+                        <div class="otp-inputs" dir="ltr">
+                            <input type="text" id="digit1" class="otp-digit" maxlength="1" data-index="1" autofocus>
+                            <input type="text" id="digit2" class="otp-digit" maxlength="1" data-index="2">
+                            <input type="text" id="digit3" class="otp-digit" maxlength="1" data-index="3">
+                            <input type="text" id="digit4" class="otp-digit" maxlength="1" data-index="4">
+                            <input type="text" id="digit5" class="otp-digit" maxlength="1" data-index="5">
+                            <input type="text" id="digit6" class="otp-digit" maxlength="1" data-index="6">
+                        </div>
+                        <div class="otp-error" id="otp-error"></div>
+                    </div>
+                    
+                    <div class="timer-container">
+                        <div class="timer">
+                            <i class="fas fa-clock"></i>
+                            <span id="timer">۰۵:۰۰</span>
+                        </div>
+                        <button type="button" class="resend-btn" id="resendBtn" disabled>
+                            ارسال مجدد کد
+                        </button>
+                    </div>
+                    
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="trust-device" name="trust-device">
+                        <label for="trust-device">این دستگاه را به عنوان دستگاه معتبر بشناس (برای ۳۰ روز نیاز به تأیید مجدد نخواهد بود)</label>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn" id="submitBtn">
+                        <span class="btn-text">تأیید و ادامه</span>
+                        <i class="fas fa-check-circle"></i>
+                    </button>
+                    
+                    <div class="alternative-options">
+                        <p>راه‌های دیگر تأیید</p>
+                        <div class="options">
+                            <button type="button" class="alt-option-btn" id="voiceCallBtn">
+                                <i class="fas fa-phone-alt"></i>
+                                دریافت کد صوتی
+                            </button>
+                            <button type="button" class="alt-option-btn" id="emailResendBtn">
+                                <i class="fas fa-paper-plane"></i>
+                                ارسال مجدد به ایمیل
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="back-link">
+                        <a href="#">
+                            <i class="fas fa-arrow-right"></i>
+                            بازگشت به صفحه ثبت‌نام
+                        </a>
+                    </div>
+                </form>
+                
+                <div class="support-info">
+                    <i class="fas fa-headset"></i>
+                    <p>در صورت مشکل در دریافت کد با <a href="#">پشتیبانی</a> تماس بگیرید</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Modal برای نمایش موفقیت‌آمیز بودن تأیید -->
+        <div class="modal" id="successModal">
+            <div class="modal-content">
+                <div class="modal-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h3>تأیید هویت موفقیت‌آمیز بود!</h3>
+                <p>حساب کاربری شما با موفقیت تأیید شد. در حال انتقال به داشبورد...</p>
+                <div class="loading-bar">
+                    <div class="loading-progress"></div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Modal برای نمایش خطا -->
+        <div class="modal" id="errorModal">
+            <div class="modal-content error-modal">
+                <div class="modal-icon">
+                    <i class="fas fa-exclamation-circle"></i>
+                </div>
+                <h3>کد وارد شده نامعتبر است</h3>
+                <p>کد تأیید وارد شده صحیح نمی‌باشد. لطفاً دوباره تلاش کنید یا درخواست کد جدید نمایید.</p>
+                <div class="modal-buttons">
+                    <button class="modal-btn secondary-btn" id="tryAgainBtn">تلاش مجدد</button>
+                    <button class="modal-btn" id="requestNewCodeBtn">درخواست کد جدید</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/otp.js"></script>
+</body>
+</html>

@@ -1,0 +1,522 @@
+/* Reset و تنظیمات اولیه */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Vazirmatn', sans-serif;
+    background: linear-gradient(135deg, #f5f7fa 0%, #e4e8f0 100%);
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* فرم ثبت نام */
+.form-container {
+    display: flex;
+    background-color: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(13, 94, 166, 0.1);
+    min-height: 750px;
+    animation: fadeIn 0.8s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* بخش خوشامدگویی */
+.welcome-section {
+    flex: 1;
+    background: linear-gradient(160deg, #0D5EA6 0%, #1a6fc1 100%);
+    color: white;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+}
+
+.welcome-section::before {
+    content: '';
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.05);
+    top: -150px;
+    right: -150px;
+}
+
+.welcome-section::after {
+    content: '';
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.05);
+    bottom: -100px;
+    left: -100px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 40px;
+    z-index: 1;
+}
+
+.logo i {
+    margin-left: 10px;
+    font-size: 28px;
+    color: #EAA64D;
+}
+
+.welcome-title {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    line-height: 1.3;
+    z-index: 1;
+}
+
+.welcome-text {
+    font-size: 16px;
+    opacity: 0.9;
+    margin-bottom: 40px;
+    z-index: 1;
+}
+
+.features {
+    margin-bottom: 50px;
+    z-index: 1;
+}
+
+.feature {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+.feature i {
+    color: #EAA64D;
+    margin-left: 10px;
+    font-size: 18px;
+}
+
+.illustration {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    font-size: 150px;
+    color: rgba(255, 255, 255, 0.1);
+    z-index: 1;
+    animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+/* بخش فرم */
+.form-section {
+    flex: 1.2;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-header {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.form-header h2 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #0D5EA6;
+    margin-bottom: 10px;
+}
+
+.form-header p {
+    color: #666;
+    font-size: 15px;
+}
+
+/* فرم */
+form {
+    flex: 1;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-row .form-group {
+    flex: 1;
+}
+
+label {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 8px;
+    color: #444;
+}
+
+label i {
+    margin-left: 8px;
+    color: #0D5EA6;
+}
+
+input, select {
+    width: 100%;
+    padding: 14px 16px;
+    border: 2px solid #e1e5eb;
+    border-radius: 10px;
+    font-size: 15px;
+    font-family: 'Vazirmatn', sans-serif;
+    transition: all 0.3s ease;
+    background-color: #f9fafc;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #0D5EA6;
+    box-shadow: 0 0 0 3px rgba(13, 94, 166, 0.1);
+    background-color: #fff;
+}
+
+input:valid:not(:placeholder-shown) {
+    border-color: #28a745;
+}
+
+input:invalid:not(:placeholder-shown) {
+    border-color: #dc3545;
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: flex-start;
+}
+
+.checkbox-group input {
+    width: auto;
+    margin-left: 10px;
+    margin-top: 5px;
+}
+
+.checkbox-group label {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.terms-link {
+    color: #0D5EA6;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.2s;
+}
+
+.terms-link:hover {
+    color: #EAA64D;
+    text-decoration: underline;
+}
+
+/* دکمه ارسال */
+.submit-btn {
+    width: 100%;
+    background: linear-gradient(to left, #0D5EA6 0%, #1a6fc1 100%);
+    color: white;
+    border: none;
+    padding: 16px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    font-family: 'Vazirmatn', sans-serif;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 15px rgba(13, 94, 166, 0.3);
+}
+
+.submit-btn:hover {
+    background: linear-gradient(to left, #0a4d8c 0%, #0D5EA6 100%);
+    box-shadow: 0 6px 20px rgba(13, 94, 166, 0.4);
+    transform: translateY(-2px);
+}
+
+.submit-btn:active {
+    transform: translateY(0);
+}
+
+.submit-btn i {
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+/* لینک ورود */
+.login-link {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.login-link p {
+    color: #666;
+    font-size: 15px;
+}
+
+.login-link a {
+    color: #0D5EA6;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.2s;
+}
+
+.login-link a:hover {
+    color: #EAA64D;
+    text-decoration: underline;
+}
+
+/* ورود با شبکه‌های اجتماعی */
+.social-login {
+    text-align: center;
+    border-top: 1px solid #eee;
+    padding-top: 25px;
+}
+
+.social-login p {
+    color: #666;
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.social-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 20px;
+    border-radius: 10px;
+    border: 2px solid #e1e5eb;
+    background-color: white;
+    font-family: 'Vazirmatn', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    flex: 1;
+    max-width: 150px;
+}
+
+.social-btn i {
+    margin-left: 8px;
+    font-size: 18px;
+}
+
+.google-btn:hover {
+    background-color: #f8f9fa;
+    border-color: #C78A3B;
+    color: #A16D28;
+}
+
+.github-btn:hover {
+    background-color: #f8f9fa;
+    border-color: #333;
+    color: #333;
+}
+
+/* پیغام خطا */
+.error-message {
+    color: #dc3545;
+    font-size: 13px;
+    margin-top: 5px;
+    min-height: 18px;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.error-message.show {
+    opacity: 1;
+}
+
+/* مدال موفقیت */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    animation: fadeIn 0.3s ease-out;
+}
+
+.modal-content {
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    max-width: 450px;
+    width: 90%;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    animation: slideUp 0.4s ease-out;
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.modal-icon {
+    font-size: 70px;
+    color: #28a745;
+    margin-bottom: 20px;
+    animation: scaleIn 0.5s ease-out;
+}
+
+@keyframes scaleIn {
+    from { transform: scale(0); }
+    to { transform: scale(1); }
+}
+
+.modal-content h3 {
+    font-size: 24px;
+    color: #0D5EA6;
+    margin-bottom: 15px;
+}
+
+.modal-content p {
+    color: #666;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.modal-btn {
+    background-color: #0D5EA6;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    font-family: 'Vazirmatn', sans-serif;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.modal-btn:hover {
+    background-color: #0a4d8c;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(13, 94, 166, 0.3);
+}
+
+/* رسپانسیو */
+@media (max-width: 992px) {
+    .form-container {
+        flex-direction: column;
+        max-width: 600px;
+        margin: 0 auto;
+    }
+    
+    .welcome-section {
+        padding: 30px;
+    }
+    
+    .illustration {
+        font-size: 100px;
+        margin-top: 20px;
+    }
+    
+    .welcome-title {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 768px) {
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+    
+    .form-section {
+        padding: 30px 25px;
+    }
+    
+    .social-icons {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .social-btn {
+        max-width: 100%;
+        width: 100%;
+    }
+    
+    .welcome-title {
+        font-size: 24px;
+    }
+    
+    .form-header h2 {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+    
+    .form-section, .welcome-section {
+        padding: 25px 20px;
+    }
+    
+    .logo {
+        font-size: 20px;
+    }
+    
+    .welcome-title {
+        font-size: 22px;
+    }
+    
+    .modal-content {
+        padding: 30px 20px;
+    }
+}
